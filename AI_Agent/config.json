@@ -1,0 +1,5 @@
+{
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "api_key": "sk-e31aa68a2b854746987719d39201263a",
+  "model": "qwen3-coder-flash"
+}
